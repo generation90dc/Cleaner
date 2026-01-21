@@ -1,5 +1,5 @@
 @echo off
-title reported.lol
+title RushCleaner
 for /f "tokens=3 delims=\" %%a in ("%appdata%") do set USERNAME=%%a
 reg delete "HKEY_LOCAL_MACHINE\SOFTWARE\Classes\com.epicgames.launcher" /f"
 reg delete "HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\NetworkList\Nla\Cache" /f"
@@ -13932,3 +13932,4 @@ rmdir "%programdata%\Battle.net" / s / q
 rmdir "%programdata%\Blizzard Entertainment" / s / q
 rmdir "%Documents%\Call Of Duty Modern Warfare" / s / q
 cmd /C del /s /f /q "%localappdata%\Temp\*.*"
+
